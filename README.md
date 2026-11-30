@@ -10,6 +10,32 @@ An interactive, step-by-step course on **the language of the cloud**: how a requ
 
 ---
 
+## 📘 HOW IT WORKS
+
+**Where it fits:** Cloud Engineer + AI lane, step 13 of the [post-CCP study roadmap](https://rmctech-ai.github.io/roadmap.html).
+
+| | |
+|---|---|
+| **The lab** | Two modes. **HTTP** sends requests to a simulated Pet Shelter API (`https://api.shelter.example/v1`). **Spec** lints an OpenAPI file and runs contract tests. |
+| **What you type** | A `.http` file: `###` between requests, `@name = value` variables used as `{{name}}`, assertions like `?? status == 201`. curl works too. Sandbox token: `Bearer demo-token`. |
+| **Course tip** | The lab fills `{{id}}`, `{{etag}}` and `{{access_token}}` from earlier responses, so read a chain of requests as one story. |
+| **Then do it for real** | Use the same `.http` files in VS Code REST Client or Postman against a real API. |
+
+Everything runs in your browser. Nothing touches a real AWS account, so break things freely.
+
+**The study loop (60–90 min per lesson)**
+
+1. Read the overview and the "why" (5 min). Say where you'd use it at work.
+2. Walk the 5 steps with the **Diagram** tab open (20 min). Write down each Memory Hook.
+3. Retype the commands or code in the lab. Don't copy-paste (15 min).
+4. Take the quiz (5 min). Reread the step behind every wrong answer.
+5. Do the ⚑ challenge **without the hint** (15–30 min). Hint only after 15 minutes stuck.
+6. Log it (5 min): one line in your learning log with what you built and what surprised you.
+
+Progress and XP live in this browser's local storage, so study on one browser profile. Sunday: reread the Cheat Sheet and redo one old challenge with no hints.
+
+---
+
 ## ▶ Run it
 
 No build step. Plain HTML/CSS/JS.
